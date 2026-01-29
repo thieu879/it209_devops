@@ -1,0 +1,29 @@
+Bước 1: Tạo thư mục và file ẩn
+- Tạo thư mục bi_mat:
+  mkdir bi_mat
+- Vào thư mục bi_mat:
+  cd bi_mat
+- Tạo file ẩn .kho_bau:
+  touch .kho_bau
+
+Bước 2: Hiển thị file ẩn
+- Liệt kê tất cả các file, bao gồm file ẩn:
+  ls -a
+- Liệt kê file ẩn với thông tin chi tiết:
+  ls -la
+
+Câu lệnh đã dùng để hiển thị file ẩn:
+ls -a
+
+Bước 3: Liệt kê thư mục /etc với thông tin chi tiết và sắp xếp theo thời gian sửa đổi
+- Lệnh hiển thị chi tiết, sắp xếp theo thời gian (mới nhất ở dưới cùng):
+  ls -ltr /etc
+
+Giải thích các tùy chọn:
+- l → hiển thị thông tin chi tiết (quyền, người sở hữu, dung lượng, thời gian)
+- t → sắp xếp theo thời gian sửa đổi
+- r → đảo ngược thứ tự (nếu muốn mới nhất ở dưới cùng)
+
+Bước 4: Kết quả
+- Ảnh chụp màn hình kết quả liệt kê thư mục /etc đã sắp xếp (đính kèm trong báo cáo).
+

@@ -1,0 +1,86 @@
+QUA TRINH THUC HANH
+
+BUOC 1: MO LAI FILE BANG VIM
+
+Lenh thuc hien:
+cd ~
+vim xin-chao.txt
+
+File duoc mo trong trinh soan thao Vim o Normal Mode.
+
+BUOC 2: DIEU HUONG CON TRO
+
+Su dung cac phim sau de dieu huong:
+h: sang trai
+l: sang phai
+j: xuong duoi
+k: len tren
+
+Hoac co the dung cac phim mui ten tren ban phim.
+
+BUOC 3: COPY DONG
+
+Di chuyen con tro toi dong:
+Toi dang hoc Linux.
+
+Thao tac:
+Nhan phim:
+yy
+
+Ket qua:
+Dong hien tai duoc copy vao bo nho tam cua Vim.
+
+BUOC 4: DAN DONG
+
+Di chuyen con tro xuong cuoi file.
+
+Thao tac:
+Nhan phim:
+p
+
+Lap lai thao tac:
+Nhan p tong cong 3 lan.
+
+Ket qua:
+Dong "Toi dang hoc Linux." duoc dan them 3 lan o phia duoi file.
+
+BUOC 5: XOA DONG
+
+Di chuyen con tro toi mot dong vua dan.
+
+Thao tac:
+Nhan phim:
+dd
+
+Ket qua:
+Dong dang chon bi xoa khoi file.
+
+BUOC 6: HOAN TAC (UNDO)
+
+Thao tac:
+Nhan phim:
+u
+
+Ket qua:
+Dong vua bi xoa duoc khoi phuc lai.
+
+BUOC 7: LUU VA THOAT FILE
+
+Thao tac:
+Nhan phim Esc de quay ve Normal Mode.
+Nhap lenh:
+:wq
+
+Nhan Enter de luu va thoat Vim.
+
+CAC PHIM TAT DA SU DUNG
+
+yy: Copy (sao chep) dong hien tai.
+
+p: Dan (paste) noi dung da copy xuong dong ben duoi.
+
+dd: Xoa dong hien tai.
+
+u: Hoan tac thao tac vua thuc hien (Undo).
+
+h, j, k, l: Dieu huong con tro trong file.

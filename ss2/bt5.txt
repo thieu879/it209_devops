@@ -1,0 +1,77 @@
+QUA TRINH THUC HANH
+
+BUOC 1: CHUAN BI THONG TIN KET NOI
+
+Thong tin server:
+
+Dia chi IP: 192.168.1.100
+
+Username: student
+
+Port SSH: 22
+
+Dinh dang ket noi day du:
+student@192.168.1.100
+
+BUOC 2: KIEM TRA THU MUC .ssh TREN MAY CA NHAN
+
+Lenh thuc hien:
+cd ~
+ls -a
+
+Kiem tra thu muc .ssh:
+Neu chua ton tai thu muc .ssh thi tao moi:
+
+mkdir .ssh
+
+Thu muc ~/.ssh/ dung de luu cac cau hinh va khoa lien quan den SSH.
+
+BUOC 3: TAO FILE CONFIG TRONG THU MUC .ssh
+
+Di chuyen vao thu muc .ssh:
+
+cd ~/.ssh
+
+Tao hoac mo file config:
+
+Tren Linux / MacOS:
+nano config
+
+Tren Windows PowerShell:
+notepad config
+
+Luu y: File co ten la "config", khong co duoi .txt.
+
+BUOC 4: THEM NOI DUNG VAO FILE CONFIG
+
+Noi dung cau hinh duoc them vao file config:
+
+Host my-linux
+HostName 192.168.1.100
+User student
+Port 22
+
+Giai thich:
+
+Host: ten ngan gon dung de ket noi
+
+HostName: dia chi IP hoac domain cua server
+
+User: ten tai khoan dang nhap
+
+Port: cong SSH
+
+Sau khi nhap xong, luu file va thoat.
+
+BUOC 5: KET NOI KIEM THU
+
+Tai terminal, thuc hien lenh:
+
+ssh my-linux
+
+He thong se tu dong su dung thong tin trong file config de ket noi.
+
+Nhap mat khau SSH (neu chua cau hinh SSH key).
+
+Ket qua:
+Dang nhap thanh cong vao server voi tai khoan student.

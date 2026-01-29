@@ -1,0 +1,93 @@
+MO TA CAU TRUC THU MUC CAN TAO
+
+Cau truc thu muc duoc tao nhu sau:
+
+hoc-linux
+|-- bai-tap
+|-- ghi-chu
+
+QUA TRINH THUC HANH
+
+Buoc 1: Tao thu muc hoc-linux va cac thu muc con
+
+Lenh thuc hien:
+mkdir hoc-linux
+cd hoc-linux
+mkdir bai-tap
+mkdir ghi-chu
+
+Kiem tra:
+ls
+
+Ket qua:
+bai-tap
+ghi-chu
+
+Buoc 2: Vao thu muc bai-tap va tao cac file
+
+Lenh thuc hien:
+cd bai-tap
+touch danh-sach-lenh.txt
+touch ghi-chu-buoi-1.txt
+touch .file-an.txt
+
+Buoc 3: Liet ke file va phan biet file an
+
+Lenh:
+ls
+
+Ket qua:
+danh-sach-lenh.txt
+ghi-chu-buoi-1.txt
+
+Lenh:
+ls -a
+
+Ket qua:
+.
+..
+danh-sach-lenh.txt
+ghi-chu-buoi-1.txt
+.file-an.txt
+
+Nhan xet:
+File co ten bat dau bang dau cham (.) la file an va chi hien thi khi dung ls -a.
+
+Buoc 4: Them noi dung vao cac file bang echo
+
+Lenh thuc hien:
+echo "Danh sach cac lenh Linux co ban" > danh-sach-lenh.txt
+echo "Ghi chu buoi thuc hanh Linux thu nhat" > ghi-chu-buoi-1.txt
+echo "Day la file an trong Linux" > .file-an.txt
+
+Buoc 5: Xem noi dung file
+
+Xem bang cat:
+cat danh-sach-lenh.txt
+
+Ket qua:
+Danh sach cac lenh Linux co ban
+
+Xem bang head:
+head ghi-chu-buoi-1.txt
+
+Ket qua:
+Ghi chu buoi thuc hanh Linux thu nhat
+
+Xem bang tail:
+tail .file-an.txt
+
+Ket qua:
+Day la file an trong Linux
+
+Buoc 6: Quay ve thu muc home va kiem tra
+
+Lenh thuc hien:
+cd ~
+ls
+
+Ket qua:
+hoc-linux
+...
+
+Lenh cd ~ giup quay ve thu muc home cua nguoi dung.

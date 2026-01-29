@@ -1,0 +1,61 @@
+QUA TRINH THUC HANH
+
+BUOC 1: TAO VA MO FILE BANG VIM
+
+Lenh thuc hien:
+cd ~
+vim xin-chao.txt
+
+Sau khi thuc hien lenh, trinh soan thao Vim duoc mo ra.
+
+BUOC 2: CHUYEN SANG INSERT MODE
+
+Thao tac:
+Nhan phim i
+
+Ket qua:
+Vim chuyen tu Normal Mode sang Insert Mode.
+O goc duoi man hinh hien thi chu:
+-- INSERT --
+
+Insert Mode dung de nhap va chinh sua noi dung van ban.
+
+BUOC 3: SOAN THAO NOI DUNG FILE
+
+Noi dung duoc nhap vao file:
+
+Day la bai thuc hanh Vim dau tien.
+Toi dang hoc Linux.
+Vim rat kho nhung rat manh.
+
+BUOC 4: LUU VA THOAT FILE
+
+Thao tac:
+Nhan phim Esc de quay ve Normal Mode.
+
+Nhap lenh:
+:wq
+
+Nhan Enter de luu file va thoat khoi Vim.
+
+BUOC 5: KIEM TRA NOI DUNG FILE DA LUU
+
+Lenh thuc hien:
+cat xin-chao.txt
+
+Ket qua:
+Day la bai thuc hanh Vim dau tien.
+Toi dang hoc Linux.
+Vim rat kho nhung rat manh.
+
+Noi dung file da duoc luu thanh cong.
+
+THOAT KHAN CAP KHONG LUU
+
+Neu muon thoat khoi Vim ma khong luu noi dung vua chinh sua, co the su dung:
+
+Nhan Esc
+Nhap lenh:
+:q!
+
+Lenh nay dung trong truong hop mo nham file hoac khong muon luu thay doi.

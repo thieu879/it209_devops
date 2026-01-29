@@ -1,0 +1,83 @@
+QUA TRINH THUC HANH
+
+BUOC 1: KIEM TRA THU MUC HIEN HANH
+
+Lenh thuc hien:
+pwd
+
+Ket qua:
+/home/student
+
+Nhan xet:
+Lenh pwd (print working directory) dung de hien thi duong dan tuyet doi cua thu muc dang lam viec hien tai, con goi la thu muc hien hanh.
+
+BUOC 2: LIET KE NOI DUNG THU MUC
+
+Lenh thuc hien:
+ls
+
+Ket qua:
+hoc-linux
+ghi-chu
+xin-chao.txt
+...
+
+Lenh ls chi hien thi cac file va thu muc thong thuong.
+
+BUOC 3: LIET KE CA FILE AN
+
+Lenh thuc hien:
+ls -a
+
+Ket qua:
+.
+..
+.bashrc
+.profile
+.ssh
+hoc-linux
+ghi-chu
+xin-chao.txt
+...
+
+Nhan xet:
+
+Cac file hoac thu muc bat dau bang dau cham (.) la file an.
+
+Thu muc .ssh ton tai trong thu muc home va dung de luu cau hinh va khoa SSH.
+
+BUOC 4: XEM CHI TIET THONG TIN FILE
+
+Lenh thuc hien:
+ls -l
+
+Ket qua (rut gon):
+drwxr-xr-x student student 4096 hoc-linux
+-rw-r--r-- student student 85 xin-chao.txt
+drwx------ student student 4096 .ssh
+...
+
+Thong tin hien thi bao gom:
+
+Quyen truy cap
+
+Chu so huu (owner)
+
+Nhom (group)
+
+Kich thuoc file
+
+Thoi gian sua doi
+
+Ten file hoac thu muc
+
+BUOC 5: KET HOP CAC TUY CHON
+
+Lenh thuc hien:
+ls -la
+
+Ket qua:
+Hien thi day du thong tin chi tiet cua tat ca file, bao gom ca file an.
+
+Nhan xet:
+Lenh ls -la giup quan sat toan dien cau truc va thong tin cac file trong thu muc hien hanh.

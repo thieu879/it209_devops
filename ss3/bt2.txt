@@ -1,0 +1,88 @@
+QUA TRINH THUC HANH
+
+BUOC 1: DUNG TAI THU MUC HOME
+
+Kiem tra thu muc hien hanh:
+
+Lenh:
+pwd
+
+Ket qua:
+/home/student
+
+Thu muc hien tai la Home (~).
+
+BUOC 2: CHUYEN VAO /var/log BANG DUONG DAN TUYET DOI
+
+Lenh thuc hien:
+cd /var/log
+
+Kiem tra:
+pwd
+
+Ket qua:
+/var/log
+
+Nhan xet:
+Duong dan bat dau bang dau / nen day la duong dan tuyet doi.
+
+BUOC 3: TU /var/log CHUYEN SANG /etc BANG DUONG DAN TUONG DOI
+
+Lenh thuc hien:
+cd ../etc
+
+Kiem tra:
+pwd
+
+Ket qua:
+/etc
+
+Nhan xet:
+Lenh cd ../etc khong bat dau bang /, su dung .. de di len thu muc cha, nen day la duong dan tuong doi.
+
+BUOC 4: TU /etc QUAY LAI THU MUC VUA DUNG TRUOC DO
+
+Lenh thuc hien:
+cd -
+
+Kiem tra:
+pwd
+
+Ket qua:
+/var/log
+
+Nhan xet:
+Lenh cd - dung de quay lai thu muc vua dung truoc do ma khong can go lai duong dan.
+
+BUOC 5: QUAY VE THU MUC HOME BANG LENH NGAN GON NHAT
+
+Lenh thuc hien:
+cd ~
+
+Kiem tra:
+pwd
+
+Ket qua:
+/home/student
+
+Nhan xet:
+Ky hieu ~ dai dien cho thu muc Home cua nguoi dung.
+
+LICH SU LENH DA SU DUNG
+
+Lenh thuc hien:
+history | tail -n 10
+
+Ket qua (vi du):
+pwd
+cd /var/log
+pwd
+cd ../etc
+pwd
+cd -
+pwd
+cd ~
+pwd
+history | tail -n 10
+
+Lich su lenh cho thay da su dung day du duong dan tuyet doi, tuong doi va cac duong tat theo dung yeu cau bai tap.

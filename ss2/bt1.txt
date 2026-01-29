@@ -1,0 +1,138 @@
+NOI DUNG THUC HANH
+
+Buoc 1: Kiem tra thu muc hien tai
+
+Lenh thuc hien:
+pwd
+
+Ket qua:
+/home/student
+
+Lenh pwd dung de hien thi duong dan thu muc dang lam viec hien tai.
+
+Buoc 2: Di chuyen ve thu muc goc
+
+Lenh thuc hien:
+cd /
+
+Kiem tra lai:
+pwd
+
+Ket qua:
+/
+
+Dau / dai dien cho thu muc goc cua he thong Linux.
+
+Buoc 3: Liet ke noi dung thu muc goc
+
+Lenh thuc hien:
+ls
+
+Ket qua:
+bin
+boot
+dev
+etc
+home
+lib
+lib64
+media
+mnt
+opt
+proc
+root
+run
+sbin
+srv
+sys
+tmp
+usr
+var
+
+Day la cac thu muc chinh cua he thong Linux.
+
+Buoc 4: Di chuyen vao thu muc home
+
+Lenh thuc hien:
+cd /home
+ls
+
+Ket qua:
+student
+
+Thu muc /home chua thu muc rieng cua cac nguoi dung tren he thong.
+
+Buoc 5: Quay lai thu muc cha
+
+Lenh thuc hien:
+cd ..
+
+Kiem tra:
+pwd
+
+Ket qua:
+/
+
+Lenh cd .. dung de quay ve thu muc cap tren.
+
+Buoc 6: Xem chi tiet thu muc goc
+
+Lenh thuc hien:
+ls -l
+
+Ket qua (rut gon):
+drwxr-xr-x bin
+drwxr-xr-x boot
+drwxr-xr-x dev
+drwxr-xr-x etc
+drwxr-xr-x home
+...
+
+Lenh ls -l hien thi thong tin chi tiet ve quyen, chu so huu va loai thu muc.
+
+SO DO CAY THU MUC LINUX
+
+Mo phong cau truc cay thu muc:
+
+/
+|-- bin
+|-- boot
+|-- dev
+|-- etc
+|-- home
+| |-- student
+|-- lib
+|-- lib64
+|-- media
+|-- mnt
+|-- opt
+|-- proc
+|-- root
+|-- run
+|-- sbin
+|-- srv
+|-- sys
+|-- tmp
+|-- usr
+|-- var
+
+So do tren giup hinh dung ro rang cau truc phan cap cua he thong Linux.
+
+GIAI THICH CAC THU MUC CHINH
+
+/ la thu muc goc, chua toan bo he thong file.
+/bin chua cac lenh co ban de su dung he thong.
+/boot chua cac file phuc vu qua trinh khoi dong.
+/dev chua cac file dai dien cho thiet bi phan cung.
+/etc chua cac file cau hinh he thong.
+/home chua thu muc rieng cua nguoi dung.
+/lib va /lib64 chua cac thu vien can thiet cho he thong.
+/media chua cac thiet bi gan ngoai nhu USB.
+/mnt dung de mount tam thoi he thong file.
+/opt chua cac phan mem cai them.
+/proc la he thong file ao cung cap thong tin tien trinh.
+/root la thu muc home cua tai khoan root.
+/sbin chua cac lenh quan tri he thong.
+/tmp chua cac file tam thoi.
+/usr chua chuong trinh va tai nguyen cho nguoi dung.
+/var chua du lieu thay doi nhu log va cache.

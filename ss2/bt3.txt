@@ -1,0 +1,98 @@
+MO TA BAI THUC HANH
+
+Bai thuc hanh tiep tuc tu cau truc thu muc da tao o bai truoc:
+
+hoc-linux
+|-- bai-tap
+| |-- danh-sach-lenh.txt
+| |-- ghi-chu-buoi-1.txt
+| |-- .file-an.txt
+|-- ghi-chu
+
+QUA TRINH THUC HANH
+
+Buoc 1: Vao thu muc bai-tap va kiem tra file hien co
+
+Lenh thuc hien:
+cd ~/hoc-linux/bai-tap
+ls -la
+
+Ket qua:
+.
+..
+danh-sach-lenh.txt
+ghi-chu-buoi-1.txt
+.file-an.txt
+
+Lenh ls -la hien thi day du file thuong va file an.
+
+Buoc 2: Sao chep file sang thu muc ghi-chu voi ten moi
+
+Lenh thuc hien:
+cp danh-sach-lenh.txt ../ghi-chu/danh-sach-lenh-ban-sao.txt
+
+Lenh cp dung de sao chep file, file goc van giu nguyen.
+
+Buoc 3: Di chuyen file an sang thu muc ghi-chu
+
+Lenh thuc hien:
+mv .file-an.txt ../ghi-chu/
+
+Lenh mv dung de di chuyen file sang vi tri moi.
+
+Buoc 4: Vao thu muc ghi-chu va kiem tra ket qua
+
+Lenh thuc hien:
+cd ../ghi-chu
+ls -la
+
+Ket qua:
+.
+..
+danh-sach-lenh-ban-sao.txt
+.file-an.txt
+
+Thu muc ghi-chu da nhan dung cac file duoc sao chep va di chuyen.
+
+Buoc 5: Xoa file an toan voi tuy chon hoi xac nhan
+
+Lenh thuc hien:
+rm -i danh-sach-lenh-ban-sao.txt
+
+He thong hoi xac nhan truoc khi xoa:
+remove regular file 'danh-sach-lenh-ban-sao.txt'? y
+
+Sau khi dong y, file duoc xoa.
+
+Buoc 6: Thu xoa thu muc bai-tap bang rmdir
+
+Lenh thuc hien:
+rmdir ../bai-tap
+
+Ket qua:
+rmdir: failed to remove '../bai-tap': Directory not empty
+
+Nhan xet:
+Lenh rmdir chi xoa duoc thu muc rong.
+
+Buoc 7: Xoa toan bo thu muc bai-tap dung cach
+
+Lenh thuc hien:
+rm -ri ../bai-tap
+
+Tuy chon -r xoa de quy toan bo noi dung.
+Tuy chon -i yeu cau xac nhan tung buoc, dam bao an toan.
+
+Thu muc bai-tap da duoc xoa hoan toan.
+
+Buoc 8: Quay ve thu muc home va kiem tra
+
+Lenh thuc hien:
+cd ~
+ls
+
+Ket qua:
+hoc-linux
+...
+
+Chi con thu muc ghi-chu ben trong hoc-linux.

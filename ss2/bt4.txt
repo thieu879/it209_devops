@@ -1,0 +1,87 @@
+QUA TRINH THUC HANH
+
+Buoc 1: Vao thu muc hoc-linux va tao thu muc du-lieu
+
+Lenh thuc hien:
+cd ~/hoc-linux
+mkdir du-lieu
+cd du-lieu
+
+Buoc 2: Tao file danh-sach-qua.txt
+
+Lenh thuc hien:
+touch danh-sach-qua.txt
+
+Buoc 3: Ghi du lieu vao file bang toan tu >
+
+Lenh thuc hien:
+echo "Tao" > danh-sach-qua.txt
+
+Nhan xet:
+Toan tu > ghi du lieu vao file va ghi de noi dung cu neu file da ton tai.
+
+Buoc 4: Them nhieu dong vao file bang toan tu >>
+
+Lenh thuc hien:
+echo "Chuoi" >> danh-sach-qua.txt
+echo "Cam" >> danh-sach-qua.txt
+echo "Xoai" >> danh-sach-qua.txt
+echo "Tao my" >> danh-sach-qua.txt
+echo "Tao ta" >> danh-sach-qua.txt
+
+Toan tu >> dung de ghi tiep noi dung vao cuoi file, khong lam mat noi dung cu.
+
+Buoc 5: Xem lai noi dung file
+
+Lenh thuc hien:
+cat danh-sach-qua.txt
+
+Ket qua:
+Tao
+Chuoi
+Cam
+Xoai
+Tao my
+Tao ta
+
+THUC HANH PIPE, GREP VA WC
+
+Buoc 6: Loc cac dong chua tu "Tao"
+
+Lenh thuc hien:
+cat danh-sach-qua.txt | grep Tao
+
+Ket qua:
+Tao
+Tao my
+Tao ta
+
+Dau | dung de chuyen ket qua cua lenh truoc lam dau vao cho lenh sau.
+
+Buoc 7: Dem so dong chua tu "Tao"
+
+Lenh thuc hien:
+cat danh-sach-qua.txt | grep Tao | wc -l
+
+Ket qua:
+3
+
+Lenh wc -l dung de dem so dong.
+
+LUU VA XEM LAI LICH SU LENH
+
+Buoc 8: Xem lich su cac lenh da go
+
+Lenh thuc hien:
+history
+
+Co the luu lich su ra file:
+history > lich-su-lenh.txt
+
+CAU HOI BAO CAO
+
+Cau hoi:
+Neu o buoc 4 dung > thay vi >> thi dieu gi xay ra?
+
+Tra loi:
+Neu dung toan tu > thay cho >>, moi lan ghi se xoa toan bo noi dung cu trong file va chi giu lai dong moi nhat. Ket qua cuoi cung file se chi con mot dong duy nhat duoc ghi sau cung.
